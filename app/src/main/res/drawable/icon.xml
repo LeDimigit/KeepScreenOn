@@ -4,11 +4,6 @@
     android:viewportWidth="135.47"
     android:viewportHeight="135.47">
   <path
-      android:pathData="M33.87,0L101.6,0A33.87,33.87 0,0 1,135.47 33.87L135.47,101.6A33.87,33.87 0,0 1,101.6 135.47L33.87,135.47A33.87,33.87 0,0 1,0 101.6L0,33.87A33.87,33.87 0,0 1,33.87 0z"
-      android:strokeWidth="0"
-      android:fillColor="#ffffff"
-      android:strokeColor="#00000000"/>
-  <path
       android:pathData="M56.87,115.5L78.59,115.5A3.53,3.53 0,0 1,82.12 119.03L82.12,119.03A3.53,3.53 0,0 1,78.59 122.56L56.87,122.56A3.53,3.53 0,0 1,53.34 119.03L53.34,119.03A3.53,3.53 0,0 1,56.87 115.5z"
       android:strokeWidth="1.33"
       android:fillColor="#000000"
